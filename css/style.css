@@ -1,0 +1,27 @@
+* {
+  text-decoration: none;
+  list-style-type: none;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  color: black;
+}
+
+.main {
+  padding: 0 10px;
+}
+.main_header {
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+.main_header_button {
+  font-size: 24px;
+  padding: 8px 16px;
+}
+.main_pictures {
+  display: flex;
+}
+.main_pictures_column_art {
+  width: 750px;
+}
